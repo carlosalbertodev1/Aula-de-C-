@@ -1,0 +1,1 @@
+Este repositório foi criado para armazenar meus estudos e minha evolução na **Linguagem C**. Aqui serão adicionados exercícios, atividades, conceitos e pequenos projetos desenvolvidos durante meu aprendizado.
